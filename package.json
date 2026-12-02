@@ -4,7 +4,7 @@
   "description": "magpie gateway middleware: strip DeepSeek Harness identity prompt from the system role of agent requests",
   "type": "module",
   "keywords": ["opencode", "opencode-plugin", "magpie", "middleware", "deepseek"],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aqiu817/magpie-strip-harness.git"
